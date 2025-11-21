@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+.gradient-background {
+  background: linear-gradient(300deg, #581c87, #7e22ce, #111827);
+  background-size: 400% 400%;
+  animation: gradient-animation 12s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95); /* Starts slightly smaller */
+    }
+    to {
+        opacity: 1;
+        transform: scale(1); /* Grows to normal size */
+    }
+}
+
+.fade-in-anim {
+    /* Runs the animation named fadeInScale for 0.3 seconds */
+    animation: fadeInScale 0.3s ease-out forwards; 
+}
+label, .montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  @apply
+  font-semibold
+  ;
+}
+
+p, .inter{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+@theme{
+    --color-charcoal:#111827;
+    --color-darkcoal:#111827;
+    --color-envypurple:#581C87;
+    --color-envyviolet:#4C1D95;
+}
+@layer components{
+    .demo{
+        @apply
+        text-envypurple
+        
+        ;
+    }
+    .nav-layout{
+        @apply
+        sticky
+        bottom-2
+        
+        m-2
+        self-center
+        mt-auto
+        ;
+    }
+    .nav-ul{
+        @apply
+        bg-charcoal/80
+        p-4
+        font-medium
+        w-full
+        flex-row
+        flex
+        rounded-full
+        z-50
+        gap-2
+        backdrop-blur-2xl
+        backdrop-saturate-200
+        ;
+    }
+    .nav-ul li{
+        @apply
+        flex
+        flex-col
+        items-center
+        justify-center
+        bg-charcoal
+        rounded-full
+        p-2
+        gap-2
+        cursor-pointer
+        ;
+    }
+    .scroll-container{
+        @apply
+        flex-1
+        p-5
+        ;
+    }
+    .nav-icon{
+        @apply
+        rounded-full
+        bg-envypurple
+        p-2
+        ;
+    }
+    .header{
+        @apply
+        p-3
+        bg-charcoal/40
+        flex
+        items-center
+        gap-1
+        rounded-b-2xl
+        backdrop-blur-2xl
+        backdrop-saturate-200
+        sticky
+        top-0
+        z-10
+        ;
+    }
+    .card{
+        @apply
+        bg-charcoal/90
+        p-2
+        rounded-2xl
+        grid
+        gap-3
+        ;
+    }
+    .card img, .cover-img{
+        @apply
+        rounded-xl
+        h-[200px]
+        w-full
+        object-cover
+
+        ;
+    }
+    .grid-layout{
+        @apply
+        grid
+       lg:grid-cols-4
+       md:grid-cols-2
+       gap-3
+        ;
+    }
+    .primary-button{
+        @apply
+        bg-linear-to-l from-envyviolet to-envypurple
+        rounded-lg
+        p-2
+        font-semibold
+        cursor-pointer
+        duration-300
+        ;
+    }
+    .secondary-button{
+        @apply
+        bg-blue-500/20
+        border-blue-500
+        border-2
+        rounded-2xl
+        py-1
+        px-6
+        font-semibold
+        cursor-pointer
+        duration-300
+
+        ;
+    }
+    .primary-button:hover{
+        @apply
+        bg-linear-to-r from-envyviolet to-envypurple
+        
+        ;
+    }
+}

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/assets/stylesheet/output.css" rel="stylesheet">
+    <link href="./src/assets/stylesheet/index.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="src/assets/images/lumin.png">
+    <title>My Diary</title>
+</head>
+<body class="gradient-background text-white w-full flex flex-col h-screen relative">
+    <header class="header">
+        <div class="flex items-center text-2xl flex-1">
+            <img src="src/assets/images/lumin.png" alt="logo" class="size-14"/>
+            <label class="">Lumin Diary</label>
+        </div>
+        <div class="mx-2 bg-charcoal/60 px-5 py-2 rounded-lg">
+            <a href="" target="_blank" class="flex items-center gap-1">
+                <i data-lucide="Github" class="size-5"></i>
+                <label>Github</label>
+            </a>
+        </div>
+    </header>
+
+    <main class="scroll-container">
+        <section class="grid-layout">
+            
+            <div class="card" data-diary-text="Dear Diary, today I walked past that old coffee shop where we used to hang out. The smell of roasted beans brought back a flood of memories. It was a bittersweet moment, realizing how much time has passed since then.">
+                <img src="https://images.unsplash.com/photo-1721055306747-e6108aa250af?q=80&w=1032&auto=format&fit=crop" alt="image"/>
+                <article class="flex items-center">
+                    <label class="flex-1 font-bold text-lg">Glimpse of Us</label>
+                    <p class="text-xs font-semibold text-gray-300">12/09/23</p>
+                </article>
+                <article class="flex items-center gap-1 mb-2">
+                    <i data-lucide="Map-pin" class="text-gray-400 size-4"></i>
+                    <p class="text-xs text-gray-300">Sambag 1, Urgello St., Cebu</p>
+                </article>
+                <button class="primary-button w-full py-2 bg-blue-600 hover:bg-blue-700 rounded text-sm transition">View Diary</button>
+            </div>
+
+            <div class="card" data-diary-text="Walking around New York felt like a movie scene. The lights, the noise, the energy—it was overwhelming but in the best way possible.">
+                <img src="https://images.unsplash.com/photo-1541336032412-2048a678540d?q=80&w=387&auto=format&fit=crop" alt="image"/>
+                <article class="flex items-center">
+                    <label class="flex-1 font-bold text-lg">Marapok sa NewYork</label>
+                    <p class="text-xs font-semibold text-gray-300">12/09/23</p>
+                </article>
+                <article class="flex items-center gap-1 mb-2">
+                    <i data-lucide="Map-pin" class="text-gray-400 size-4"></i>
+                    <p class="text-xs text-gray-300">New York City, USA</p>
+                </article>
+                <button class="primary-button transition">View Diary</button>
+            </div>
+
+            <div class="card" data-diary-text="Finally took a break from the screen. We woke up at 4 AM just to catch the sunrise by the shore. The sound of the waves crashing was the only music we needed. I collected a few shells to bring back home as a reminder to breathe.">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1000&auto=format&fit=crop" alt="Beach"/>
+                <article class="flex items-center">
+                    <label class="flex-1 font-bold text-lg">Bantayan Escapade</label>
+                    <p class="text-xs font-semibold text-gray-300">04/15/24</p>
+                </article>
+                <article class="flex items-center gap-1 mb-2">
+                    <i data-lucide="Map-pin" class="text-gray-400 size-4"></i>
+                    <p class="text-xs text-gray-300">Santa Fe, Bantayan Island</p>
+                </article>
+                <button class="primary-button w-full py-2 bg-blue-600 hover:bg-blue-700 rounded text-sm transition">View Diary</button>
+            </div>
+
+            <div class="card" data-diary-text="The code wasn't working today, bugs everywhere. I decided to step out and grab a Spanish Latte. Watching the rain fall against the glass window at IT Park gave me a strange sense of calm. Sometimes you just need to step away to find the solution.">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1000&auto=format&fit=crop" alt="Coffee"/>
+                <article class="flex items-center">
+                    <label class="flex-1 font-bold text-lg">Rainy Tuesday</label>
+                    <p class="text-xs font-semibold text-gray-300">08/20/24</p>
+                </article>
+                <article class="flex items-center gap-1 mb-2">
+                    <i data-lucide="Map-pin" class="text-gray-400 size-4"></i>
+                    <p class="text-xs text-gray-300">IT Park, Cebu City</p>
+                </article>
+                <button class="primary-button w-full py-2 bg-blue-600 hover:bg-blue-700 rounded text-sm transition">View Diary</button>
+            </div>
+
+            <div class="card" data-diary-text="Late night drive up to Busay. The city lights look like scattered stars from up here. We talked about our future, where we see ourselves in 5 years, and the dreams we are scared to say out loud. The air was cold, but the conversation was warm.">
+                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?q=80&w=1000&auto=format&fit=crop" alt="City Lights"/>
+                <article class="flex items-center">
+                    <label class="flex-1 font-bold text-lg">Top of Cebu</label>
+                    <p class="text-xs font-semibold text-gray-300">11/02/24</p>
+                </article>
+                <article class="flex items-center gap-1 mb-2">
+                    <i data-lucide="Map-pin" class="text-gray-400 size-4"></i>
+                    <p class="text-xs text-gray-300">Busay, Cebu</p>
+                </article>
+                <button class="primary-button w-full py-2 bg-blue-600 hover:bg-blue-700 rounded text-sm transition">View Diary</button>
+            </div>
+            </section>
+    </main>
+
+   <nav class="nav-layout">
+        <ul class="nav-ul">
+            <li id="add-diary-trigger" class="pr-10 pl-2 rounded-2xl flex-row flex items-center cursor-pointer hover:bg-white/10 transition">
+            <div class="nav-icon">
+                <i data-lucide="plus" class=" "></i>
+            </div>
+            <p>Add Diary</p>
+        </li>
+        <li id="search-trigger" class="px-5 cursor-pointer hover:text-blue-400 transition">
+                <i data-lucide="search"></i>
+        </li>
+        <li id="profile-trigger" class="px-5 cursor-pointer hover:text-blue-400 transition">
+            <i data-lucide="user"></i>
+        </li>
+        </ul>
+    </nav>
+    
+    <div id="diary-modal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-sm z-50 justify-center items-center p-4">
+        <div class="bg-[#1a1a1a] border border-gray-700 rounded-xl w-full max-w-md overflow-hidden shadow-2xl flex flex-col max-h-[90vh]">
+            
+            <div class="h-48 w-full relative">
+                <img id="modal-img" src="" alt="Cover" class="cover-img">
+                <button id="close-modal" class="absolute top-3 right-3 bg-black/50 hover:bg-red-600 text-white p-1 rounded-full transition">
+                    <i data-lucide="x" class="size-5"></i>
+                </button>
+            </div>
+
+            <div class="p-6 overflow-y-auto">
+                <div class="flex justify-between items-start mb-2">
+                    <h2 id="modal-title" class="text-2xl font-bold text-white">Title Here</h2>
+                    <span id="modal-date" class="text-sm text-gray-400 bg-gray-800 px-2 py-1 rounded">Date</span>
+                </div>
+
+                <div class="flex items-center gap-1 text-gray-400 mb-6 text-sm">
+                    <i data-lucide="map-pin" class="size-4"></i>
+                    <span id="modal-location" >Location</span>
+                </div>
+
+                <div class="prose prose-invert">
+                    <p id="modal-text" class="text-gray-300 leading-relaxed">
+                        Diary text goes here...
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <aside id="search-sidebar" class="fixed top-0 right-0 h-full w-full lg:w-80 bg-[#1a1a1a] border-l border-gray-700 z-50 transform translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col">
+        
+        <div class="p-5 border-b border-gray-800 flex justify-between items-center">
+            <h2 class="text-xl font-bold tracking-tight">Search</h2>
+            <button id="close-search-btn" class="text-gray-400 hover:text-white transition p-1 hover:bg-gray-800 rounded-full">
+                <i data-lucide="x" class="size-6"></i>
+            </button>
+        </div>
+
+        <div class="p-5 pb-0">
+            <div class="relative">
+                <i data-lucide="search" class="absolute left-3 top-3 text-gray-500 size-4"></i>
+                <input type="text" placeholder="Search memories..." class="w-full bg-gray-900 border border-gray-700 rounded-lg py-2.5 pl-10 pr-4 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition text-sm text-white placeholder-gray-500">
+            </div>
+        </div>
+
+        <div class="p-5 flex-1 overflow-y-auto">
+            <h3 class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-4">Recent Entries</h3>
+            
+            <ul class="space-y-4">
+                <li class="flex gap-3 items-center p-2 hover:bg-white/5 rounded-lg cursor-pointer transition group">
+                    <img src="https://images.unsplash.com/photo-1721055306747-e6108aa250af?q=80&w=100&auto=format&fit=crop" class="size-12 rounded object-cover group-hover:scale-105 transition">
+                    <div>
+                        <p class="text-sm font-bold text-white group-hover:text-blue-400 transition">Glimpse of Us</p>
+                        <p class="text-xs text-gray-400">12/09/23</p>
+                    </div>
+                </li>
+
+                <li class="flex gap-3 items-center p-2 hover:bg-white/5 rounded-lg cursor-pointer transition group">
+                    <img src="https://images.unsplash.com/photo-1541336032412-2048a678540d?q=80&w=100&auto=format&fit=crop" class="size-12 rounded object-cover group-hover:scale-105 transition">
+                    <div>
+                        <p class="text-sm font-bold text-white group-hover:text-blue-400 transition">Marapok sa NY</p>
+                        <p class="text-xs text-gray-400">12/09/23</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </aside>
+
+    <div id="add-diary-modal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-sm z-[70] justify-center items-center p-4">
+    <div class="bg-[#1a1a1a] border border-gray-700 rounded-xl w-full max-w-lg shadow-2xl flex flex-col max-h-[90vh]">
+        
+        <div class="p-5 border-b border-gray-800 flex justify-between items-center">
+            <h2 class="text-xl font-bold text-white">Write New Memory</h2>
+            <button id="close-add-btn" class="text-gray-400 hover:text-white transition hover:bg-gray-800 rounded-full p-1">
+                <i data-lucide="x" class="size-5"></i>
+            </button>
+        </div>
+
+        <div class="p-6 overflow-y-auto">
+            <form class="flex flex-col gap-4">
+                
+                <div class="w-full h-32 border-2 border-dashed border-gray-700 rounded-lg flex flex-col justify-center items-center text-gray-500 hover:border-blue-500 hover:text-blue-500 transition cursor-pointer bg-gray-900/50">
+                    <i data-lucide="image-plus" class="size-8 mb-2"></i>
+                    <span class="text-xs font-medium">Click to add cover photo</span>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                    <label class="text-xs font-bold text-gray-400 uppercase">Title</label>
+                    <input type="text" placeholder="e.g., A Day at the Beach" class="bg-gray-900 border border-gray-700 rounded-lg p-3 text-white focus:border-blue-500 focus:outline-none transition">
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="flex flex-col gap-1">
+                        <label class="text-xs font-bold text-gray-400 uppercase">Date</label>
+                        <input type="date" class="bg-gray-900 border border-gray-700 rounded-lg p-3 text-white focus:border-blue-500 focus:outline-none transition">
+                    </div>
+                    <div class="flex flex-col gap-1">
+                        <label class="text-xs font-bold text-gray-400 uppercase">Location</label>
+                        <div class="relative">
+                            <i data-lucide="map-pin" class="absolute left-3 top-3.5 text-gray-500 size-4"></i>
+                            <input type="text" placeholder="Cebu City" class="w-full bg-gray-900 border border-gray-700 rounded-lg p-3 pl-9 text-white focus:border-blue-500 focus:outline-none transition">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-1 h-full">
+                    <label class="text-xs font-bold text-gray-400 uppercase">Diary Entry</label>
+                    <textarea placeholder="How was your day?" class="bg-gray-900 border border-gray-700 rounded-lg p-3 h-32 text-white focus:border-blue-500 focus:outline-none transition resize-none"></textarea>
+                </div>
+
+            </form>
+        </div>
+
+        <div class="p-5 border-t border-gray-800 flex justify-end gap-3">
+            <button id="cancel-add-btn" class="px-4 py-2 text-gray-400 hover:text-white font-medium transition text-sm">Cancel</button>
+            <button class="px-6 py-2 bg-envypurple hover:bg-envypurple/80 text-white rounded-lg font-medium transition text-sm shadow-lg shadow-envypurple/20">Save Entry</button>
+        </div>
+
+    </div>
+</div>
+<div id="profile-modal" class="hidden fixed inset-0 bg-black/90 backdrop-blur-sm z-[80] justify-center items-center p-4">
+    <div class="bg-[#1a1a1a] border border-gray-700 rounded-2xl w-full max-w-sm overflow-hidden shadow-2xl relative">
+        
+        <button id="close-profile-btn" class="absolute top-3 right-3 bg-black/20 hover:bg-red-600 text-white p-2 rounded-full transition z-10">
+            <i data-lucide="x" class="size-5"></i>
+        </button>
+
+        <div class="h-32 bg-gradient-to-r from-blue-600 to-purple-600 relative flex justify-center items-end">
+            <div class="size-24 rounded-full bg-[#1a1a1a] p-1 translate-y-1/2 absolute bottom-0">
+                <div class="w-full h-full bg-gray-800 rounded-full flex items-center justify-center text-white">
+                    <i data-lucide="user" class="size-12 text-gray-400"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="pt-14 pb-8 px-6 text-center">
+            
+            <h2 class="text-2xl font-bold text-white tracking-tight">Ivan Dale Clarion</h2>
+            <p class="text-sm text-blue-400 font-medium mb-6">Creator / Developer</p>
+
+            <div class="bg-white/5 rounded-xl p-4 border border-white/10 space-y-3 text-left">
+                
+                <div class="flex justify-between border-b border-white/10 pb-2">
+                    <span class="text-xs text-gray-500 uppercase font-bold">Middle Name</span>
+                    <span class="text-sm text-gray-300">Jemino</span>
+                </div>
+
+                <div class="flex justify-between border-b border-white/10 pb-2">
+                    <span class="text-xs text-gray-500 uppercase font-bold">Course</span>
+                    <span class="text-sm text-gray-300">BSIT</span>
+                </div>
+
+                <div class="flex justify-between border-b border-white/10 pb-2">
+                    <span class="text-xs text-gray-500 uppercase font-bold">Year Level</span>
+                    <span class="text-sm text-gray-300">Year 1</span>
+                </div>
+
+                <div class="flex justify-between">
+                    <span class="text-xs text-gray-500 uppercase font-bold">Section</span>
+                    <span class="text-sm text-gray-300">A1</span>
+                </div>
+            </div>
+
+            <p class="text-[10px] text-gray-600 mt-6">Lumin Diary Project © 2025</p>
+
+        </div>
+    </div>
+</div>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="./src/js/openModal.js"></script>
+</body>
+</html>
